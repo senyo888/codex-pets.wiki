@@ -18,11 +18,17 @@ You don’t need to download any files.
 
 ## Bring Codex Pets to Home Assistant with Taplin
 
-Taplin is a Home Assistant AI companion. [Try the interactive demo](https://senyo888.github.io/codex-pets/taplin/)
-with sample data. The [source and tour](https://github.com/senyo888/taplin/blob/main/docs/tour.md)
-are public. The [preview setup guide](https://github.com/senyo888/taplin/blob/main/docs/installation.md#custom-marketplace-repository)
-explains how to try the release candidate through a custom Marketplace repository.
-There’s no stable release yet.
+Taplin is a Home Assistant AI companion. [Try the interactive demo](https://senyo888.github.io/codex-pets/taplin/#demo)
+with sample data. It never connects to your home.
+
+Taplin’s [source code](https://github.com/senyo888/taplin) and
+[illustrated tour](https://github.com/senyo888/taplin/blob/main/docs/tour.md)
+are public.
+
+**Taplin’s branch preview has ended.** Marketplace installation opens with
+Taplin 1.0.0, the first stable release. Check the [installation guide](https://github.com/senyo888/taplin/blob/main/docs/installation.md)
+for availability. If you already have the preview, keep it installed and
+[back it up](https://github.com/senyo888/taplin/blob/main/docs/migration.md#backup-and-recovery-for-both-builds). Marketplace can’t reinstall it.
 
 Already using Taplin? [Invite a friend or use local files](Home-Assistant-with-Taplin).
 Bubble, Sprout and Ember come with Taplin.

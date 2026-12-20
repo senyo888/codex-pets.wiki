@@ -6,9 +6,12 @@ with sample data. It never connects to your home.
 
 Taplin’s [source code](https://github.com/senyo888/taplin) and
 [illustrated tour](https://github.com/senyo888/taplin/blob/main/docs/tour.md)
-are public. The [preview setup guide](https://github.com/senyo888/taplin/blob/main/docs/installation.md#custom-marketplace-repository)
-explains how to try the release candidate through a custom Marketplace repository.
-There’s no stable release yet.
+are public.
+
+**Taplin’s branch preview has ended.** Marketplace installation opens with
+Taplin 1.0.0, the first stable release. Check the [installation guide](https://github.com/senyo888/taplin/blob/main/docs/installation.md)
+for availability. If you already have the preview, keep it installed and
+[back it up](https://github.com/senyo888/taplin/blob/main/docs/migration.md#backup-and-recovery-for-both-builds). Marketplace can’t reinstall it.
 
 The [Taplin selection](https://senyo888.github.io/codex-pets/taplin/#pick) includes
 three residents, seven visiting friends and one special guest.
