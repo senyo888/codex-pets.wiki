@@ -4,6 +4,12 @@
 the animated companions for the Codex desktop app. Open a card and expand
 **Meet your pet** to get to know them.
 
+## Adopt in ChatGPT
+
+[Pick one of 11 pets](Adopt-in-ChatGPT) or choose **Adopt in ChatGPT** on a
+catalogue card. Sign in if asked and confirm adoption in ChatGPT.
+You don’t need to download any files.
+
 ## On your desktop
 
 [Install a pet](https://senyo888.github.io/codex-pets/guides/install/) with

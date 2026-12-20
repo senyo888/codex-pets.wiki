@@ -17,8 +17,8 @@ three residents, seven visiting friends and one special guest.
 - **Visiting friends** — Bella, AetherWing, AetherCore, AetherMite, Aetherbite, Calian and Scarlet
 - **Special guest** — Pocket Santa
 
-For a desktop pet, choose **Open in Codex** on the pet’s installer page.
-You can skip Taplin.
+For a desktop pet, choose **Open in Codex** on the pet’s installer page. You can skip Taplin.
+To adopt in ChatGPT, [choose a pet](Adopt-in-ChatGPT) and confirm on its shared page. Your Taplin visitor stays the same.
 
 ## Invite a friend
 
