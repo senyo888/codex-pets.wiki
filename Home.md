@@ -1,5 +1,10 @@
 # Codex Pets
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/senyo888/codex-pets/releases/download/v1.1.0/codex-pets-v1.1.0-winter-lab-static.png">
+  <img src="https://github.com/senyo888/codex-pets/releases/download/v1.1.0/codex-pets-v1.1.0-winter-lab.gif" alt="Bubble, Ember and Sprout turn to watch Pocket Santa offer a green parcel in the Codex Pets Winter Lab." width="100%">
+</picture>
+
 [Browse the catalogue](https://senyo888.github.io/codex-pets/#catalogue) to meet
 the animated companions for the Codex desktop app. Open a card and expand
 **Meet your pet** to get to know them.
