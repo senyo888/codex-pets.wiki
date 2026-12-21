@@ -26,17 +26,21 @@ You don’t need to download any files.
 Taplin is a Home Assistant AI companion. [Try the interactive demo](https://senyo888.github.io/codex-pets/taplin/#demo)
 with sample data. It never connects to your home.
 
-Taplin’s [source code](https://github.com/senyo888/taplin) and
-[illustrated tour](https://github.com/senyo888/taplin/blob/main/docs/tour.md)
-are public.
+[Taplin 1.0.0](https://github.com/senyo888/taplin/releases/tag/1.0.0) is available through Home Assistant’s built-in
+Marketplace. Setup requires an administrator account and **Home Assistant 2026.12.2 or later**.
+For a first install, open **Settings → Marketplace → Add from link** and
+[follow the setup steps](Home-Assistant-with-Taplin#install-taplin).
 
-**Taplin’s branch preview has ended.** Marketplace installation opens with
-Taplin 1.0.0, the first stable release. Check the [installation guide](https://github.com/senyo888/taplin/blob/main/docs/installation.md)
-for availability. If you already have the preview, keep it installed and
-[back it up](https://github.com/senyo888/taplin/blob/main/docs/migration.md#backup-and-recovery-for-both-builds). Marketplace can’t reinstall it.
+**Already using Taplin?** If you have the preview, keep it installed and
+[back it up before updating](https://github.com/senyo888/taplin/blob/main/docs/migration.md#backup-and-recovery-for-both-builds).
+Marketplace can’t reinstall the preview. If you [installed files manually](https://github.com/senyo888/taplin/blob/main/docs/migration.md#changing-installation-method),
+keep that copy in place and skip the Marketplace steps.
 
-Already using Taplin? [Invite a friend or use local files](Home-Assistant-with-Taplin).
 Bubble, Sprout and Ember come with Taplin.
+[Invite a friend](Home-Assistant-with-Taplin#invite-a-friend) or
+[bring your own files](Home-Assistant-with-Taplin#bring-your-own-files).
+
+[Illustrated tour](https://github.com/senyo888/taplin/blob/main/docs/tour.md) · [Source code](https://github.com/senyo888/taplin)
 
 ## For creators
 

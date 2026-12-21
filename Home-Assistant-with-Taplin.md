@@ -4,14 +4,7 @@
 [Try the interactive demo](https://senyo888.github.io/codex-pets/taplin/#demo)
 with sample data. It never connects to your home.
 
-Taplin’s [source code](https://github.com/senyo888/taplin) and
-[illustrated tour](https://github.com/senyo888/taplin/blob/main/docs/tour.md)
-are public.
-
-**Taplin’s branch preview has ended.** Marketplace installation opens with
-Taplin 1.0.0, the first stable release. Check the [installation guide](https://github.com/senyo888/taplin/blob/main/docs/installation.md)
-for availability. If you already have the preview, keep it installed and
-[back it up](https://github.com/senyo888/taplin/blob/main/docs/migration.md#backup-and-recovery-for-both-builds). Marketplace can’t reinstall it.
+[Illustrated tour](https://github.com/senyo888/taplin/blob/main/docs/tour.md) · [Source code](https://github.com/senyo888/taplin)
 
 The [Taplin selection](https://senyo888.github.io/codex-pets/taplin/#pick) includes
 three residents, seven visiting friends and one special guest.
@@ -23,17 +16,57 @@ three residents, seven visiting friends and one special guest.
 For a desktop pet, choose **Open in Codex** on the pet’s installer page. You can skip Taplin.
 To adopt in ChatGPT, [choose a pet](Adopt-in-ChatGPT) and confirm on its shared page. Your Taplin visitor stays the same.
 
+## Install Taplin
+
+[Taplin 1.0.0](https://github.com/senyo888/taplin/releases/tag/1.0.0) is available through Home Assistant’s built-in
+Marketplace. Setup requires an administrator account and **Home Assistant 2026.12.2 or later**.
+
+**Already using Taplin?** If you have the preview, keep it installed and
+[back it up before updating](https://github.com/senyo888/taplin/blob/main/docs/migration.md#backup-and-recovery-for-both-builds).
+Marketplace can’t reinstall the preview. If you [installed files manually](https://github.com/senyo888/taplin/blob/main/docs/migration.md#changing-installation-method),
+keep that copy in place and skip the Marketplace steps.
+
+### First installation
+
+1. Open **Settings → Marketplace → Add from link**. Enter `https://github.com/senyo888/taplin`
+   and choose **Add**. Connect GitHub through Home Assistant if prompted.
+2. Open **Taplin** from **Browse**. If asked for the type, choose **Dashboard**.
+3. Check that Marketplace offers a stable release, starting with **1.0.0**.
+   Skip commit IDs and pre-releases. Choose **Install**, then **Reload**.
+
+If this is your first custom card and Taplin is missing after a reload,
+[check the installed module](https://github.com/senyo888/taplin/blob/main/docs/troubleshooting.md#installation).
+If the module still returns a 404 on a new server, an administrator may need to restart Home Assistant once.
+
+### Choose where your pet appears
+
+Open **Edit dashboard → Add card → Taplin**.
+
+- **Floating pet** — Choose **Add Taplin to sidebar → Create sidebar entry**.
+  Wait for **Taplin is ready**, cancel the unsaved card and choose **Done**.
+  Open **Taplin → Start setup** in the sidebar to choose the view, person and pet.
+- **Dashboard card** — Skip the sidebar step. Choose a pet, save the card
+  and choose **Done**.
+
+As an administrator, tap the paw on the welcome page or the light on the
+saved card. Open **Quick start → Check installation** and allow up to a minute
+for all five checks.
+
 ## Invite a friend
 
-If you already use Taplin, follow the [illustrated invitation steps](https://github.com/senyo888/taplin/blob/main/docs/tour.md#invite-a-friend) on your dashboard.
+Follow the [illustrated invitation steps](https://github.com/senyo888/taplin/blob/main/docs/tour.md#invite-a-friend) on your dashboard.
 
 1. Tap the paw or the light on the Taplin card.
 2. Choose **Pet and movement** → **More pets** → **Codex Pets**.
-3. Choose a friend and check the preview. Tap **Invite to stay**.
-4. If a friend is already visiting, confirm the replacement or cancel to keep them.
+3. Preview a friend. For a first visit, choose **Invite to stay**.
+   If someone is already visiting, choose **Replace friend** or cancel to keep them.
+
+Replacing a friend starts the new visit here. Other views that hosted the
+previous visitor return to their regular pets.
 
 Each browser or app remembers one visitor for each Home Assistant address
-and account. If you switch from your phone to a tablet, invite the friend
+and account. Pocket Santa and friends invited from local files share that slot.
+If you switch from your phone to a tablet, invite the friend
 on the tablet too.
 
 To end a visit, open **Pet and movement** → **Manage visit**. Choose
@@ -50,7 +83,9 @@ views on the same account, browser or app and Home Assistant address.
    [Bubble’s two files](https://senyo888.github.io/codex-pets/install/floaty/#files).
    **Bubble comes with Taplin.** You don’t need to download Bubble separately.
 3. On the Taplin card, open **Pet and movement** → **More pets** →
-   **Local files**. Select both files and check the preview before confirming.
+   **Local files**. Select both files and check the preview.
+4. Choose **Adopt pet on this browser** to keep the pet on this view or
+   **Invite friend** for a visit. Confirm with **Invite to stay** or **Replace friend**.
 
 ## If a file opens in the browser
 
