@@ -116,3 +116,14 @@ to you. You don’t need to upload the files again.
 GitHub issues are public. Leave out private links, Home Assistant details and
 personal information. Taplin chooses guests separately from catalogue review.
 A listing doesn’t guarantee an appearance or a date.
+
+---
+
+## Explore our other projects
+
+<p>
+  <a href="https://senyo888.github.io/humidity-intelligence/"><img src="https://raw.githubusercontent.com/senyo888/humidity-intelligence/6d904934c61dace7857a4fdef1d04f53df69f2b0/assets/logo.png" width="48" height="48" align="middle" alt=""> <strong>Humidity Intelligence →</strong></a>
+</p>
+<p>
+  <a href="https://senyo888.github.io/thermal-intelligence/"><img src="https://raw.githubusercontent.com/senyo888/humidity-intelligence/6d904934c61dace7857a4fdef1d04f53df69f2b0/assets/site/thermal-intelligence-logo-96.png" width="48" height="48" align="middle" alt=""> <strong>Thermal Intelligence →</strong></a>
+</p>
